@@ -12,6 +12,10 @@ export default function Login() {
       setError("Email and Password are required");
     } else {
       setError("");
+
+      // SAVE TOKEN
+      localStorage.setItem("token", "user_logged_in");
+
       alert("Login Successful");
       console.log(email, password);
     }

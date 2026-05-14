@@ -6,6 +6,12 @@ import ProductList from "./ProductList";
 import CartDemo from "./CartDemo";
 import RemoveCart from "./RemoveCart";
 import AppContext from "./AppContext";
+import CartReducer from "./CartReducer";
+import SearchProducts from "./SearchProducts";
+
+import TodoApp from "./TodoApp";
+import WeatherApp from "./WeatherApp";
+import FileUpload from "./FileUpload";
 
 function App() {
   return (
@@ -34,6 +40,22 @@ function App() {
       <hr />
 
       <AppContext />
+      <hr />
+
+      <CartReducer />
+      <hr />
+
+      <SearchProducts />
+      <hr />
+
+      <TodoApp />
+      <hr />
+
+      <WeatherApp />
+      <hr />
+
+      <FileUpload />
+      <hr />
     </div>
   );
 }
